@@ -14,6 +14,7 @@ __Legal, cheap alternative to NVG__. Gamma master is not considered a cheat.
 
 
 Written in CPP, changes gamma ramp on windows driver
+
 .cfg file directory:
 >C:\Users\<USER>\Docs\GammaMasterV3\
 
