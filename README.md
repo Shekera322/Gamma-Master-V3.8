@@ -18,7 +18,7 @@ __Legal, cheap alternative to NVG, night vision potion, etc.__. Gamma master is 
 Written in CPP, changes gamma ramp on windows driver
 
 .cfg file directory:
->C:\Users\<USER>\Docs\GammaMasterV3\
+>C:\Users\USER_NAME\Docs\GammaMasterV3\
 
 Default installation folder:
 >C:\Program Files (x86)\
